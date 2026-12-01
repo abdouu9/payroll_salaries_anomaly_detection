@@ -164,7 +164,7 @@ $$
 A robust modified Z-score based on the median and median absolute deviation (MAD) is then applied:
 
 $$
-Z_i = 0.6745 \times \frac{r_i - \operatorname{Med}(r)}{\operatorname{MAD}(r)}
+Z_i = 0.6745 \times \frac{r_i - \mathrm{Med}(r)}{\mathrm{MAD}(r)}
 $$
 
 A payslip is flagged by this approach when:
