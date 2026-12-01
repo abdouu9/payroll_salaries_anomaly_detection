@@ -146,32 +146,32 @@ Several regression algorithms were evaluated to predict the net amount payable, 
 
 The residual is calculated as:
 
-\[
+$$
 e_i = y_i - \hat{y}_i
-\]
+$$
 
 where:
 
-- \(y_i\) is the actual net pay.
-- \(\hat{y}_i\) is the predicted net pay.
+- $y_i$ is the actual net pay.
+- $\hat{y}_i$ is the predicted net pay.
 
 To make deviations more comparable across different salary levels, the residual is normalized relative to the actual net pay:
 
-\[
+$$
 r_i = \frac{y_i - \hat{y}_i}{y_i}
-\]
+$$
 
 A robust modified Z-score based on the median and median absolute deviation (MAD) is then applied:
 
-\[
+$$
 Z_i = 0.6745 \times \frac{r_i - \operatorname{Med}(r)}{\operatorname{MAD}(r)}
-\]
+$$
 
 A payslip is flagged by this approach when:
 
-\[
+$$
 |Z_i| > 4.25
-\]
+$$
 
 The threshold was selected to focus on significant deviations and limit false positives.
 
